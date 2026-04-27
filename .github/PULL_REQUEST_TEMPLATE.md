@@ -1,17 +1,24 @@
+<!-- Brief description of what this PR changes and why. -->
 
-### Contributor checklist
-<!-- replace the empty checkboxes [ ] below with checked ones [x] accordingly -->
-- [ ] My commits are rebased on the latest master branch
-- [ ] My commits are in nice logical chunks
-- [ ] My contribution is fully baked and is ready to be merged as is
-- [ ] I have tested my contribution on these devices:
- * iDevice A, iOS X.Y.Z
- * iDevice B, iOS Z.Y
+## Checklist
 
-- - - - - - - - - -
+- [ ] Branched off `main` (not `master`).
+- [ ] No Session / Oxen / Whisper trademarks or assets introduced.
+- [ ] Tests pass locally (`SessionTests`, `SessionUIKitTests`, `SessionUtilitiesKitTests`, `SessionMessagingKitTests`).
+- [ ] Commits are signed off (GPLv3 hygiene — `git commit -s` or repo's `format.signoff = true`).
+- [ ] If first contribution: added myself to `AUTHORS`.
+- [ ] If touching upstream files: `docs/ARCHITECTURE_FORK.md` updated to reflect the new edit point.
+- [ ] If introducing a new fork-only module: it lives in its own top-level directory (`Session/PingPong/`, `PingPong<X>/`) with one-line wiring from upstream files.
 
-### Description
-<!--
-Describe briefly what your pull request proposes to fix. Especially if you have more than one commit, it is helpful to give a summary of what your contribution as a whole is trying to solve. You can also use the `fixes #1234` syntax to refer to specific issues either here or in your commit message.
-Also, please describe shortly how you tested that your fix actually works.
--->
+## Type
+
+<!-- Delete those that don't apply. -->
+
+- `feat` — backportable feature
+- `fix` — backportable bugfix
+- `pp(<scope>)` — fork-only change (theme, brand, authenticator, etc.)
+- `docs`, `chore`, `refactor`, `test`, `build`, `ci`
+
+## Upstream impact
+
+<!-- Will this conflict with future upstream syncs? If yes, explain mitigation. -->

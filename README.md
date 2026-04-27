@@ -1,4 +1,14 @@
-# Session iOS
+# PingPong Messenger
+
+> **PingPong Messenger is a non-affiliated, non-endorsed fork of [Session iOS](https://github.com/session-foundation/session-ios)**, maintained at [crazyanonz/session-ios](https://github.com/crazyanonz/session-ios). This fork is licensed under [GPLv3](LICENSE) (inherited from upstream). The Session name, logo, and brand are property of the Session Technology Foundation and are not used by this fork — see [docs/LEGAL.md](docs/LEGAL.md).
+>
+> **Fork governance:** [docs/CONTRIBUTING.md](docs/CONTRIBUTING.md) · [docs/UPSTREAM_SYNC.md](docs/UPSTREAM_SYNC.md) · [docs/RELEASING.md](docs/RELEASING.md) · [docs/ARCHITECTURE_FORK.md](docs/ARCHITECTURE_FORK.md)
+>
+> The original upstream README follows below, preserved for attribution.
+
+---
+
+# Session iOS (upstream)
 
 [Download Session on the App Store](https://getsession.org/iphone)
 
